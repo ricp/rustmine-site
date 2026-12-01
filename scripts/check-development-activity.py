@@ -49,9 +49,14 @@ for path in ['index.html','progress/index.html']:
  latest=dt.datetime.fromisoformat(data["latestCoveredCommitAtUtc"])
  assert f"latest counted commit: {latest.day} {latest:%B}" in banner
 for path in ['index.html','progress/index.html','journal/index.html']:
- page=(root/path).read_text();date=end_day.isoformat()
- assert f'<time datetime="{date}">{end_day.day} NOV {end_day.year}</time>' in page
- assert f'Site content updated · <time datetime="{date}">{end_day.day} November {end_day.year} UTC</time>' in page
+ page=(root/path).read_text()
+ ribbon=re.search(r'<span>SITE UPDATED</span><time datetime="([^"]+)">([^<]+)</time>',page)
+ footer=re.search(r'Site content updated · <time datetime="([^"]+)">([^<]+)</time>',page)
+ assert ribbon and footer and ribbon[1]==footer[1]
+ updated=dt.date.fromisoformat(ribbon[1])
+ assert updated>=end_day
+ assert ribbon[2]==f'{updated.day} {updated:%b} {updated.year}'.upper()
+ assert footer[2]==f'{updated.day} {updated:%B} {updated.year} UTC'
 public=(root/'data/development-activity.json').read_text()+re.search(r'<section class="build-recent".*?</section>\s*<p class="build-jump"',text,re.S).group()
 assert not re.search(r'\b[0-9a-f]{40}\b',public),'Private commit identities must stay out of the new aggregate series'
 assert '/Users/' not in public and '/Volumes/' not in public and 'refs/heads/' not in public
