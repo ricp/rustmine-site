@@ -1,6 +1,6 @@
 # RustMine
 
-> An independent, in-development Rust rewrite of Redmine by Richard Piacentini. Application source is private. No completed Alpha, released demo, full compatibility or measured performance advantage is claimed.
+> An independent, in-development Rust rewrite of Redmine by Richard Piacentini. Application source is private. The first Alpha is in private testing with Richard on macOS Apple Silicon as of December 1, 2026. No public download, full compatibility or measured performance advantage is claimed.
 
 Reviewed: 18 November 2026 UTC. This optional index is public, not access-controlled. Discovery, indexing or use by any agent is not guaranteed.
 
