@@ -71,7 +71,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-01">1 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
+    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-05">5 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
     <div class="wrap header-row">
       <div class="brand-lockup"><a class="brand" href="/" aria-label="RustMine home"><span class="brand-mark" aria-hidden="true"><span></span></span>RustMine<span style="color:var(--accent)">.</span></a></div>
       <nav class="site-nav desktop-nav" id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/progress/">Progress</a><a href="/screens/">Screens</a><a href="/method/">Method</a><a class="nav-works" href="/what-works/">What's available</a><a href="/journal/" aria-current="page">Journal</a><a class="nav-contact" href="/#contact">Contact</a></nav>
@@ -95,6 +95,12 @@
           <p>I’m now testing the first Alpha build on macOS Apple Silicon. The goal is the same: keep Redmine’s data and files, and replace the engine underneath.</p>
           <p>On this packaged build, we verified fresh setup and startup against existing Redmine schemas on SQLite, PostgreSQL and MySQL using isolated fixtures. That gives me a build to put through its paces. I’ll check attachment handling and the normal post-login experience myself.</p>
           <p>There’s no public download yet. Follow this journal for what we learn as testing progresses.</p>
+        </article>
+        <article class="build-progress" id="search-keyboard-2026-12-05" aria-labelledby="search-keyboard-title">
+          <div class="eyebrow">Test update · <time datetime="2026-12-05">5 December 2026 UTC</time></div>
+          <h3 id="search-keyboard-title">Search keyboard focus matches Redmine in the retest.</h3>
+          <p>In a browser comparison on Apple Silicon, we clicked the Issues checkbox on an empty Search page and used Space to restore it. Tab then focused the Issues link in both RustMine and Redmine 7.0.2. The form returned to its prior state before Tab, and none of these actions submitted the search.</p>
+          <p>The focus outline still differs slightly. This test did not cover Enter or searches with a query, and it does not change the private Alpha release.</p>
         </article>
         <section class="build-recent" id="activity" aria-labelledby="activity-title"><div class="eyebrow">November · application activity</div><h3 id="activity-title">Committed work, day by day.</h3>
 <p><strong>1,373 unique application commits in the sources checked on <time datetime="2026-11-28T03:20:52.555000+00:00">28 November, 03:20 UTC</time>.</strong> The latest counted commit was on 24 November. Untested and unmerged commits count. Merge commits are included. This is source activity, not a test-pass, feature-completion or release count.</p>
@@ -323,7 +329,7 @@
       <p class="viewer-caption" id="viewer-description"></p>
     </div>
   </div>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-01">1 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-05">5 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
