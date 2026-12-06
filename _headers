@@ -5,3 +5,8 @@
   Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors https://demo.rustmine.org; base-uri 'none'; form-action 'none'; sandbox allow-scripts allow-same-origin
   Referrer-Policy: no-referrer
   X-Robots-Tag: noindex, nofollow
+
+/demo-analytics-frame
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors https://demo.rustmine.org; base-uri 'none'; form-action 'none'; sandbox allow-scripts allow-same-origin
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
