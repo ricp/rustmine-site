@@ -59,3 +59,5 @@
 !/llms.txt
 !/for-agents.md
 !/_headers
+!/demo-analytics-frame.html
+!/demo-analytics-bridge.js
