@@ -7,6 +7,7 @@
   <link rel="canonical" href="https://rustmine.org/feedback/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/feedback/form.css">
+  <script src="/feedback/prefill.js" defer></script>
   <title>Report a problem · RustMine</title>
 </head>
 <body>
@@ -28,8 +29,9 @@
     <textarea name="actual" id="actual" rows="5" maxlength="3000" required></textarea>
     <label for="expected">What did you expect? <span lang="ja">期待した結果</span></label>
     <textarea name="expected" id="expected" rows="3" maxlength="1500" required></textarea>
-    <label for="build">Page, RustMine build, OS or database type (optional) <span lang="ja">画面・ビルド・OS・データベースの種類（任意）</span></label>
-    <input name="build" id="build" maxlength="300">
+    <label for="build">Page, sort, RustMine build, OS or database type (optional) <span lang="ja">画面・並び順・ビルド・OS・データベースの種類（任意）</span></label>
+    <input name="build" id="build" maxlength="300" aria-describedby="prefill-note">
+    <p class="fine" id="prefill-note" hidden>RustMine filled in the page or sort. You can edit or remove it before sending. <span lang="ja">画面や並び順が自動入力されています。送信前に編集・削除できます。</span></p>
     <label for="email">Email for follow-up (optional) <span lang="ja">返信先メールアドレス（任意）</span></label>
     <input name="email" id="email" type="email" maxlength="254" autocomplete="email">
     <div hidden><label for="nickname">Leave blank</label><input id="nickname" name="nickname" tabindex="-1" autocomplete="off"></div>
