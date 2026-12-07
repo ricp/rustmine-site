@@ -4,7 +4,28 @@
   "assets": {
     "directory": ".",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "none"
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/feedback/submit"
+    ]
   },
-  "previews": {}
+  "previews": {},
+  "main": "worker/feedback.mjs",
+  "d1_databases": [
+    {
+      "binding": "FEEDBACK_DB",
+      "database_name": "rustmine-tester-feedback"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "FEEDBACK_LIMIT",
+      "namespace_id": "62061207",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ]
 }

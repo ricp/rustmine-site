@@ -61,3 +61,8 @@
 !/_headers
 !/demo-analytics-frame.html
 !/demo-analytics-bridge.js
+
+!/feedback/
+!/feedback/*
+!/feedback/index.html
+!/feedback/form.css
