@@ -1,10 +1,11 @@
 # RustMine
 
-> An independent, in-development Rust rewrite of Redmine by Richard Piacentini. Application source is private. The first Alpha is in private testing with Richard on macOS Apple Silicon as of December 1, 2026. No public download, full compatibility or measured performance advantage is claimed.
+> An independent, in-development Rust rewrite of Redmine by Richard Piacentini. Application source is private. The public browser demo is available. No public download, full compatibility or performance advantage is claimed.
 
-Reviewed: 18 November 2026 UTC. This optional index is public, not access-controlled. Discovery, indexing or use by any agent is not guaranteed.
+Reviewed: 10 December 2026 UTC. This optional index is public, not access-controlled. Discovery, indexing or use by any agent is not guaranteed.
 
 ## Start here
+- [Public browser demo](https://demo.rustmine.org/): fictional data, not a production-ready release.
 - [Current status and compatibility](https://rustmine.org/status/): availability, tested baselines, database/workflow evidence and open gates.
 - [For agents](https://rustmine.org/for-agents.md): concise factual reference, relevance context and citation limits.
 - [Progress](https://rustmine.org/progress/): dated accepted scopes and unfinished work.

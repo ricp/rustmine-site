@@ -60,6 +60,16 @@ for path in ['index.html','progress/index.html','journal/index.html']:
 public=(root/'data/development-activity.json').read_text()+re.search(r'<section class="build-recent".*?</section>\s*<p class="build-jump"',text,re.S).group()
 assert not re.search(r'\b[0-9a-f]{40}\b',public),'Private commit identities must stay out of the new aggregate series'
 assert '/Users/' not in public and '/Volumes/' not in public and 'refs/heads/' not in public
+december=data['decemberAvailableRefs']
+dec_start=dt.date.fromisoformat(december['range']['start'])
+dec_end=dt.date.fromisoformat(december['range']['end'])
+assert dt.datetime.fromisoformat(december['countedAtUtc']).date()==dec_end
+assert [row['date'] for row in december['daily']]==[(dec_start+dt.timedelta(days=i)).isoformat() for i in range((dec_end-dec_start).days+1)]
+assert december['knownCountsAreLowerBounds']
+assert re.findall(r'data-december-count="([^"]+)">(\d+)</span>',text)==[(row['date'],str(row['commitsLowerBound'])) for row in december['daily'] if row['commitsLowerBound'] is not None]
+dec_section=re.search(r'<section class="build-progress" id="december-activity".*?</section>',text,re.S).group()
+assert december['countedAtUtc'] in dec_section and 'unavailable, not zero' in dec_section
+assert not re.search(r'\b[0-9a-f]{40}\b', dec_section)
 parser=argparse.ArgumentParser();parser.add_argument('--census',type=Path);parser.add_argument('--remote-union',type=Path);parser.add_argument('--remote-history',type=Path);args=parser.parse_args()
 if args.census:
  census=json.loads(args.census.read_text());cutoff=dt.datetime.fromisoformat(census['cutoff']).timestamp();start=dt.datetime(2026,11,1,tzinfo=dt.timezone.utc).timestamp();commits={};local_graph={}

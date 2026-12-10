@@ -179,5 +179,53 @@
   "coverage": "Lower bound for the scanned local and live remote refs. Commit totals are unavailable for November 5–14 and 25–28. Some later work was verified separately and is described in the journal, not counted as zero.",
   "liveRemoteRefsObservedAtUtc": "2026-11-28T03:20:52.555Z",
   "lastCensusAtUtc": "2026-11-28T03:20:52.555000+00:00",
-  "latestCoveredCommitAtUtc": "2026-11-24T08:41:03+00:00"
+  "latestCoveredCommitAtUtc": "2026-11-24T08:41:03+00:00",
+  "decemberAvailableRefs": {
+    "countedAtUtc": "2026-12-09T09:50:56+00:00",
+    "range": {
+      "start": "2026-12-01",
+      "end": "2026-12-09"
+    },
+    "scope": "Available-ref lower bound for one local application Git store and the reconciled live remote branch census. Not comparable to the November two-store count.",
+    "knownCountsAreLowerBounds": true,
+    "daily": [
+      {
+        "date": "2026-12-01",
+        "commitsLowerBound": null
+      },
+      {
+        "date": "2026-12-02",
+        "commitsLowerBound": null
+      },
+      {
+        "date": "2026-12-03",
+        "commitsLowerBound": null
+      },
+      {
+        "date": "2026-12-04",
+        "commitsLowerBound": null
+      },
+      {
+        "date": "2026-12-05",
+        "commitsLowerBound": null
+      },
+      {
+        "date": "2026-12-06",
+        "commitsLowerBound": 18
+      },
+      {
+        "date": "2026-12-07",
+        "commitsLowerBound": 26
+      },
+      {
+        "date": "2026-12-08",
+        "commitsLowerBound": 14
+      },
+      {
+        "date": "2026-12-09",
+        "commitsLowerBound": 12
+      }
+    ],
+    "qualification": "December 1–5 counts are unavailable, not zero. December 9 is partial through the UTC cutoff. Includes merges, untested work and unmerged work. Counts are not features, tests, or releases."
+  }
 }

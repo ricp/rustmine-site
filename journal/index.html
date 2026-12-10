@@ -71,7 +71,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-09">9 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
+    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-10">10 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
     <div class="wrap header-row">
       <div class="brand-lockup"><a class="brand" href="/" aria-label="RustMine home"><span class="brand-mark" aria-hidden="true"><span></span></span>RustMine<span style="color:var(--accent)">.</span></a></div>
       <nav class="site-nav desktop-nav" id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/progress/">Progress</a><a href="/screens/">Screens</a><a href="/method/">Method</a><a class="nav-works" href="/what-works/">What's available</a><a href="/journal/" aria-current="page">Journal</a><a class="nav-contact" href="/#contact">Contact</a></nav>
@@ -92,14 +92,14 @@
         <article class="build-progress" id="greenboard-compatibility-2026-12-09" aria-labelledby="greenboard-compatibility-title">
           <div class="eyebrow">Theme compatibility · <time datetime="2026-12-09">9 December 2026 UTC</time></div>
           <h3 id="greenboard-compatibility-title">What happens when a Redmine theme meets RustMine?</h3>
-          <p>We added <a href="https://nerosui.github.io/greenboard-redmine-theme/">Greenboard, a Redmine theme by nerosui</a>, as an option in the demo build and captured 354 desktop and narrow views across 89 paths in a local test. The public demo is currently set to Common Ground.</p>
+          <p>We added <a href="https://nerosui.github.io/greenboard-redmine-theme/">Greenboard, a Redmine theme by nerosui</a>, as an option in the demo build and captured 354 desktop and narrow views across 89 paths in a local test. Common Ground was selected on the public demo when we published this note.</p>
           <p>On a side-by-side Gantt test, Greenboard’s pinned header in Redmine 7.0.4 stayed in place while scrolling. RustMine uses the theme’s styles without running its JavaScript, and its header left a gap. That’s a difference for RustMine to address, not a Greenboard bug in Redmine. The theme review is not a full compatibility pass.</p>
         </article>
         <article class="build-progress" id="gantt-status-parity-2026-12-08" aria-labelledby="gantt-status-parity-title">
           <div class="eyebrow">Local parity check · <time datetime="2026-12-08">8 December 2026 UTC</time></div>
           <h3 id="gantt-status-parity-title">Checking the Gantt Status filter against Redmine 7.0.4.</h3>
           <p>On the same test project, as a guest, the Status filter matched Redmine’s vertical spacing at two browser widths. Applying the Closed or All filters and then clearing them returned the same issues in both apps.</p>
-          <p>The Mac ARM64 build passed, and an independent read-only review checked the evidence. This is a local result for one part of the Gantt. It hasn’t been deployed to the demo.</p>
+          <p>The Mac ARM64 build passed, and an independent read-only review checked the evidence. This was a local result for one part of the Gantt. It was not deployed to the demo at this checkpoint.</p>
         </article>
         <article class="build-progress" id="demo-feedback-2026-12-07" aria-labelledby="demo-feedback-title">
           <div class="eyebrow">Demo update · <time datetime="2026-12-07">7 December 2026 UTC</time></div>
@@ -127,6 +127,11 @@
           <p>In a browser comparison on Apple Silicon, we clicked the Issues checkbox on an empty Search page and used Space to restore it. Tab then focused the Issues link in both RustMine and Redmine 7.0.2. The form returned to its prior state before Tab, and none of these actions submitted the search.</p>
           <p>The focus outline still differs slightly. This test did not cover Enter or searches with a query, and it does not change the private Alpha release.</p>
         </article>
+        <section class="build-progress" id="december-activity" aria-labelledby="december-activity-title">
+          <div class="eyebrow">December · source activity</div><h3 id="december-activity-title">A partial look at December’s commits.</h3>
+          <p>One local application Git store and the checked remote branches were reconciled on <time datetime="2026-12-09T09:50:56+00:00">9 December, 09:50 UTC</time>. The observed lower bounds were <span data-december-count="2026-12-06">18</span> on 6 December, <span data-december-count="2026-12-07">26</span> on 7 December, <span data-december-count="2026-12-08">14</span> on 8 December, and <span data-december-count="2026-12-09">12</span> so far on 9 December.</p>
+          <p>Counts for 1–5 December are unavailable, not zero. The November chart below used a different set of local sources. These counts include untested and unmerged work, not completed features, test passes or releases. <a href="/data/development-activity.json">Download the activity data</a>.</p>
+        </section>
         <section class="build-recent" id="activity" aria-labelledby="activity-title"><div class="eyebrow">November · application activity</div><h3 id="activity-title">Committed work, day by day.</h3>
 <p><strong>1,373 unique application commits in the sources checked on <time datetime="2026-11-28T03:20:52.555000+00:00">28 November, 03:20 UTC</time>.</strong> The latest counted commit was on 24 November. Untested and unmerged commits count. Merge commits are included. This is source activity, not a test-pass, feature-completion or release count.</p>
 <figure class="build-chart activity-chart" data-activity-cutoff="2026-11-28T03:20:52.555000+00:00" aria-labelledby="activity-chart-title" data-chart-scope="committed-application-activity" data-latest-label="Latest activity week"><figcaption><strong id="activity-chart-title">November application commits</strong><span>1–28 November 2026 · UTC</span></figcaption>
@@ -354,7 +359,7 @@
       <p class="viewer-caption" id="viewer-description"></p>
     </div>
   </div>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-09">9 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-10">10 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
