@@ -56,3 +56,9 @@ Production uses the existing Cloudflare Workers Builds deployment. Wrangler 4.45
 Operators can review reports in the authenticated Cloudflare dashboard: Workers & Pages → D1 → rustmine-tester-feedback → Studio → reports. Export only what is needed, keep contact details out of public issues, and delete reports that are no longer needed. To verify production, submit a labeled synthetic test through the public form, check the returned ID in Studio, and record or remove the synthetic row. No attachment upload or automatic analytics is included on the feedback page.
 
 The app may link to the form with an optional URL fragment containing only the source, a known screen code and up to three known sort keys and directions. The page translates these into an editable draft and clears the fragment. It does not copy the underlying URL, filter values, record identifiers or page contents. Opening the form sends no report.
+
+## Current project status
+
+Edit `data/project-status.json` for a change in the public demo, parity reference or theme evidence. Update its revision and scope, run `python3 scripts/render-project-status.py --write`, and review the generated HTML. Run the same command without `--write` to catch stale pages. The snippets are committed static HTML, so current status remains visible without JavaScript. The manifest and generator are not public Worker assets.
+
+Do not change a dated result to match the current reference. Keep newer activity snapshots separate when the available Git stores change. A partial day or unavailable count is not a full day or a zero.

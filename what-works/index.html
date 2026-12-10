@@ -54,7 +54,7 @@
       "author": {
         "@id": "https://rustmine.org/#author"
       },
-      "dateModified": "2026-11-21"
+      "dateModified": "2026-12-10"
     },
     {
       "@type": "Person",
@@ -73,7 +73,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-11-21">21 NOV 2026</time><small>UTC · IN PROGRESS</small></div></div>
+    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-10">10 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
     <div class="wrap header-row">
       <div class="brand-lockup"><a class="brand" href="/" aria-label="RustMine home"><span class="brand-mark" aria-hidden="true"><span></span></span>RustMine<span style="color:var(--accent)">.</span></a></div>
       <nav class="site-nav desktop-nav" id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/progress/">Progress</a><a href="/screens/">Screens</a><a href="/method/">Method</a><a class="nav-works" href="/what-works/" aria-current="page">What's available</a><a href="/journal/">Journal</a><a class="nav-contact" href="/#contact">Contact</a></nav>
@@ -86,10 +86,11 @@
   <main id="main">
     <section class="works-hero" aria-labelledby="works-title"><div class="wrap">
       <div><div class="eyebrow">Menus, tested actions and known gaps</div><h1 id="works-title">What’s available in <em>RustMine</em></h1><p class="works-lead">Explore the areas already in place as we rebuild Redmine, the open-source project management and issue-tracking application, in Rust.</p></div>
-      <aside class="works-snapshot"><strong>Evidence snapshot · <time datetime="2026-11-21">21 November 2026 UTC</time></strong><span>Historical menu review: 10 November.</span><span>Selected local preview checks: build 488.</span></aside>
+      <aside class="works-snapshot"><strong>Local evidence snapshot · <time datetime="2026-11-21">21 November 2026 UTC</time></strong><span>Historical menu review: 10 November.</span><span>Selected local preview checks: build 488.</span></aside>
     </div></section>
     <section class="wrap works-main" aria-labelledby="works-browse-title">
-      <p class="works-scope"><strong>Still in development.</strong> This is a catalog of recorded local screens and checks, not access to a public application, an installable Alpha or a claim of full Redmine compatibility. <a href="/status/">Read current status and availability</a>.</p>
+      <!-- project-status:demo-catalog --><section class="works-notes" id="public-demo" aria-labelledby="works-demo-title"><h2 id="works-demo-title">Try it in the browser</h2><p><a href="https://demo.rustmine.org/">Open the public Alpha demo</a>. The current public checks cover guest views with fictional data, not every action in the menu catalog below.</p><ul><li><a href="https://demo.rustmine.org/issues">Issue list</a>: the active sort direction is exposed in the HTML. This is not a screen-reader speech test or acceptance of multi-column sorting.</li><li><a href="https://demo.rustmine.org/projects/harborlight/issues/gantt">Harborlight Gantt</a>: the chart opens without signing in. <a href="/journal/#gantt-status-parity-2026-12-08">The separate local Status-filter comparison</a> does not certify every filter, layout, edit or export.</li><li><a href="/journal/#demo-feedback-2026-12-07">Report a problem</a>: use the demo’s footer link to open the editable feedback form in a new tab. No account needed.</li></ul></section><!-- /project-status:demo-catalog -->
+      <p class="works-scope"><strong>Historical catalog below.</strong> The menu entries are selected local screens and checks, not a list of everything tested on the public demo or a full Redmine compatibility claim. <a href="/status/">Read current status and availability</a>.</p>
       <div class="works-toolbar"><h2 id="works-browse-title">Browse by menu</h2><div class="works-filters" hidden role="group" aria-label="Filter by menu"><button type="button" data-works-filter="all" aria-pressed="true">All areas</button><button type="button" data-works-filter="main" aria-pressed="false">Main menu</button><button type="button" data-works-filter="project" aria-pressed="false">Project menu</button><button type="button" data-works-filter="admin" aria-pressed="false">Administration</button></div></div>
       <p class="works-filter-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
       <div class="works-columns" aria-hidden="true"><span>Pages available</span><span>Actions verified</span><span>Known gaps</span></div>
@@ -105,7 +106,7 @@
       <details class="works-notes" open><summary>How to read this catalog</summary><p>“Pages available” means the listed screens rendered in at least one recorded check. The <time datetime="2026-11-10">10 November 2026</time> desktop audit found rendered content or forms at <strong>468 distinct paths</strong>, mostly as an administrator. This historical count is not a list of passed workflows, and those paths were not all retested on build 488.</p><p>Selected desktop and phone checks on <time datetime="2026-11-21">21 November 2026 UTC</time> used a local SQLite preview and a separate preserved-data test copy. They checked representative reads, normal sign-in/out, access boundaries and one matching attachment download. They do not certify every action, database, browser or Redmine version. The action and gap columns keep those limits beside the screens.</p><p>For dated detail, read <a href="/progress/#build">Progress</a> and the <a href="/journal/#activity">Journal activity timeline</a>. See existing <a href="/screens/#capture-issue-list">issue-list</a>, <a href="/screens/#capture-project-members-and-roles">project-members</a> and <a href="/screens/#capture-wiki-index">Wiki screenshots</a>; their original dates and captions still apply.</p></details>
     </section>
   </main>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-11-21">21 November 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-10">10 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
   <script src="/what-works.js" defer></script>
