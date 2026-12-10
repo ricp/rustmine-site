@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "revision": "2026-12-10.1",
+  "activeReference": "Redmine 7.0.4",
+  "historicalReferences": [
+    "Redmine 7.0.2",
+    "Redmine 7.0.3"
+  ],
+  "demo": {
+    "status": "public-preview",
+    "url": "https://demo.rustmine.org/",
+    "download": "not-public",
+    "data": "fictional",
+    "gantt": "https://demo.rustmine.org/projects/harborlight/issues/gantt",
+    "feedback": "/feedback/"
+  },
+  "themes": [
+    {
+      "name": "Clearline",
+      "description": "RustMine’s light theme with navy and blue accents. It has been shown on the demo, but complete visual acceptance is still open."
+    },
+    {
+      "name": "Common Ground",
+      "description": "RustMine’s cream and forest-green theme. It has been shown on the demo, but complete visual acceptance is still open."
+    },
+    {
+      "name": "Greenboard",
+      "description": "A third-party Redmine theme by nerosui, packaged as an option. RustMine uses its styles without running the theme’s JavaScript. Some layout and interaction differences remain."
+    }
+  ],
+  "verifiedDemoReads": {
+    "checkedUtc": "2026-12-10",
+    "scope": "guest public HTML only",
+    "login": "HTTP 200 with Report a problem link",
+    "issues": "HTTP 200 with aria-sort on the active issue list column",
+    "gantt": "HTTP 200 with read-only Gantt issue rows"
+  },
+  "evidence": {
+    "publicDemo": "/journal/#public-demo-2026-12-06",
+    "privateAlpha": "/journal/#private-alpha-2026-12-01",
+    "feedback": "/journal/#demo-feedback-2026-12-07",
+    "ganttLocal": "/journal/#gantt-status-parity-2026-12-08",
+    "greenboard": "/journal/#greenboard-compatibility-2026-12-09"
+  }
+}
