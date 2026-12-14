@@ -59,6 +59,6 @@ The app may link to the form with an optional URL fragment containing only the s
 
 ## Current project status
 
-Edit `data/project-status.json` for a change in the public demo, parity reference or theme evidence. Update its revision and scope, run `python3 scripts/render-project-status.py --write`, and review the generated HTML. Run the same command without `--write` to catch stale pages. The snippets are committed static HTML, so current status remains visible without JavaScript. The manifest and generator are not public Worker assets.
+Edit `data/project-status.json` for a change in the public demo, parity reference or theme evidence. Update its revision and scope, run `python3 scripts/render-project-status.py --write`, and review the generated HTML. Run the same command without `--write` to catch stale pages. The snippets are committed static HTML, so current status remains visible without JavaScript. The manifest and generator are not public Worker assets. The same generator keeps the site-wide update ribbon in sync with the most recent page update. When you edit a page, update its own footer date and regenerate the ribbons. Do not change unrelated page or evidence dates.
 
 Do not change a dated result to match the current reference. Keep newer activity snapshots separate when the available Git stores change. A partial day or unavailable count is not a full day or a zero.
