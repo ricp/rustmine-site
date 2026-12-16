@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render and check shared current status in the static pages, without a runtime build."""
 import argparse
+from datetime import date
 from html import escape
 import json
 from pathlib import Path
@@ -76,3 +77,26 @@ for filename, expected in placements.items():
             raise SystemExit(f'{filename}: regenerate with python3 scripts/render-project-status.py --write')
         path.write_text(rendered)
 print(f'Static project-status blocks verified across {len(placements)} pages ({status["revision"]}).')
+
+# The ribbon names the whole site. The footer still dates the individual page.
+ribbon = re.compile(r'(<span>SITE UPDATED</span><time datetime=")[^"]+(">)[^<]+(</time>)')
+footer = re.compile(r'Site content updated · <time datetime="([^"]+)">')
+pages = {}
+for path in sorted(root.glob('**/index.html')):
+    original = path.read_text()
+    if not ribbon.search(original):
+        continue
+    page_date = footer.search(original)
+    assert page_date, f'{path.relative_to(root)}: missing page date'
+    pages[path] = original, date.fromisoformat(page_date[1])
+
+updated = max(page_date for _, page_date in pages.values())
+label = f'{updated.day} {updated:%b %Y}'.upper()
+for path, (original, _) in pages.items():
+    rendered, count = ribbon.subn(lambda m: f'{m[1]}{updated.isoformat()}{m[2]}{label}{m[3]}', original)
+    assert count == 1, f'{path.relative_to(root)}: expected one update ribbon'
+    if rendered != original:
+        if not args.write:
+            raise SystemExit(f'{path.relative_to(root)}: regenerate with python3 scripts/render-project-status.py --write')
+        path.write_text(rendered)
+print(f'Site update ribbon verified across {len(pages)} pages ({updated.isoformat()}).')
