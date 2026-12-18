@@ -71,7 +71,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-16">16 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
+    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-18">18 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
     <div class="wrap header-row">
       <div class="brand-lockup"><a class="brand" href="/" aria-label="RustMine home"><span class="brand-mark" aria-hidden="true"><span></span></span>RustMine<span style="color:var(--accent)">.</span></a></div>
       <nav class="site-nav desktop-nav" id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/progress/">Progress</a><a href="/screens/">Screens</a><a href="/method/">Method</a><a class="nav-works" href="/what-works/">What's available</a><a href="/journal/" aria-current="page">Journal</a><a class="nav-contact" href="/#contact">Contact</a></nav>
@@ -89,6 +89,13 @@
           <aside class="build-intent" aria-label="Engineering notes"><p>Dated engineering notes.</p><small>Each entry records a verified snapshot, not a live feed.</small></aside>
         </div>
         <p class="build-jump catalog-link" id="what-works-guide"><a href="/what-works/">What’s available in RustMine? Browse the menus, tested actions and known gaps →</a></p>
+        <article class="build-progress" id="issue-report-sql-2026-12-18" aria-labelledby="issue-report-sql-2026-12-18-title">
+          <div class="eyebrow">Local engineering check · <time datetime="2026-12-18">18 December 2026 UTC</time></div>
+          <h3 id="issue-report-sql-2026-12-18-title">The Issue Report was doing extra work before it counted an issue.</h3>
+          <p>Both RustMine and Redmine 7.0.4 ran seven aggregate queries for the Project Issue Report. The extra work was in the page around the report. RustMine was asking PostgreSQL about enabled project modules one at a time. Redmine loads them together.</p>
+          <p>Following Redmine’s example cut the RustMine page from 99 to 78 SQL statements on both the first and repeat signed-in views in a local 1,000-issue test. The tested report and menu output stayed the same, and the nonmember request was still denied. Redmine still used fewer statements. Back to the query trace.</p>
+          <p>This is a local Alpha result, not an update to the public demo or a claim about page speed.</p>
+        </article>
         <article class="build-progress" id="sql-pagination-2026-12-16" aria-labelledby="sql-pagination-2026-12-16-title">
           <div class="eyebrow">Local engineering check · <time datetime="2026-12-16">16 December 2026 UTC</time></div>
           <h3 id="sql-pagination-2026-12-16-title">Same 25 issues. Less work for the database.</h3>
@@ -154,7 +161,7 @@
         <section class="build-progress" id="december-activity" aria-labelledby="december-activity-title">
           <div class="eyebrow">December · source activity</div><h3 id="december-activity-title">A partial look at December’s commits.</h3>
           <p>One local application Git store and the checked remote branches were reconciled on <time datetime="2026-12-09T09:50:56+00:00">9 December, 09:50 UTC</time>. The observed lower bounds were <span data-december-count="2026-12-06">18</span> on 6 December, <span data-december-count="2026-12-07">26</span> on 7 December, <span data-december-count="2026-12-08">14</span> on 8 December, and <span data-december-count="2026-12-09">12</span> so far on 9 December.</p>
-          <p>Counts for 1–5 December are unavailable, not zero. The November chart below used a different set of local sources. These counts include untested and unmerged work, not completed features, test passes or releases. <a href="/data/development-activity.json">Download the activity data</a>.</p>
+          <p>Counts for 1–5 December and after 9 December are unavailable, not zero. The November chart below used a different set of local sources. These counts include untested and unmerged work, not completed features, test passes or releases. <a href="/data/development-activity.json">Download the activity data</a>.</p>
         </section>
         <section class="build-recent" id="activity" aria-labelledby="activity-title"><div class="eyebrow">November · application activity</div><h3 id="activity-title">Committed work, day by day.</h3>
 <p><strong>1,373 unique application commits in the sources checked on <time datetime="2026-11-28T03:20:52.555000+00:00">28 November, 03:20 UTC</time>.</strong> The latest counted commit was on 24 November. Untested and unmerged commits count. Merge commits are included. This is source activity, not a test-pass, feature-completion or release count.</p>
@@ -383,7 +390,7 @@
       <p class="viewer-caption" id="viewer-description"></p>
     </div>
   </div>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-16">16 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-18">18 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
