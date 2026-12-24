@@ -28,6 +28,10 @@
 /data/*
 !/data/commit-history.json
 !/data/development-activity.json
+!/credits/
+/credits/*
+!/credits/index.html
+!/credits/credits.css
 !/design/
 /design/*
 !/design/index.html
