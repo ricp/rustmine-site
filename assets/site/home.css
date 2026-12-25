@@ -98,8 +98,7 @@
 .twocol p { max-width: 61ch; color: #344c46; font-size: clamp(18px, 1.38vw, 21px); line-height: 1.62; margin: 0 0 18px; text-wrap: pretty; }
 .invite .try { background: var(--forest); color: #fffefa; }
 .invite .try:hover { background: #2c6054; }
-.invite .more, .home-news a { font-weight: 650; font-size: 1rem; color: #234f43; text-decoration-color: #d66738; text-underline-offset: 5px; }
-.home-news { padding-bottom: 2rem; }
+.invite .more { font-weight: 650; font-size: 1rem; color: #234f43; text-decoration-color: #d66738; text-underline-offset: 5px; }
 .advice { background: var(--forest); color: #fffaf0; }
 .advice p { color: #eff5e9; }
 .advice em { color: var(--copper); }

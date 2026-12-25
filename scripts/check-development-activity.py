@@ -41,13 +41,13 @@ assert 'data-latest-label="Latest activity week"' in figure
 assert 'commit numbers are unavailable' in figure
 assert data['countedAtUtc'] in figure
 assert 'id="activity"' in text and text.index('id="activity"')<text.index('data-chart-scope="historical"')
-for path in ['index.html','progress/index.html']:
- banner=(root/path).read_text()
- assert 'href="/journal/#activity"' in banner
- assert f'data-activity-cutoff="{data["countedAtUtc"]}"' in banner
- assert f'{data["totalUniqueCommits"]:,} application commits' in banner
- latest=dt.datetime.fromisoformat(data["latestCoveredCommitAtUtc"])
- assert f"latest counted commit: {latest.day} {latest:%B}" in banner
+assert 'data-activity-cutoff=' not in (root/'index.html').read_text()
+banner=(root/"progress/index.html").read_text()
+assert 'href="/journal/#activity"' in banner
+assert f'data-activity-cutoff="{data["countedAtUtc"]}"' in banner
+assert f'{data["totalUniqueCommits"]:,} application commits' in banner
+latest=dt.datetime.fromisoformat(data["latestCoveredCommitAtUtc"])
+assert f"latest counted commit: {latest.day} {latest:%B}" in banner
 for path in ['index.html','progress/index.html','journal/index.html']:
  page=(root/path).read_text()
  ribbon=re.search(r'<span>SITE UPDATED</span><time datetime="([^"]+)">([^<]+)</time>',page)

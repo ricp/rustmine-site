@@ -65,23 +65,26 @@ if example:
     a,b=example['allCurrentlyReadableRefsUniqueNonMerge'].values()
     assert f'<strong>{a} and {b}</strong>' in note
     assert example['sourceReviewedCheckpoint'][:8] in note
-for name in ['index.html','progress/index.html']:
-    text=(root/name).read_text()
-    shared_region=text[text.index('<div class="build-latest"'):]
-    shared_short=re.search(r'<code>([^<]+)</code>',shared_region).group(1)
-    assert data['heads']['shared']['commit'].startswith(shared_short),(name,'shared head stale',shared_short)
-    portable_match=re.search(r'<(aside|section) class="build-progress" data-commit-scope="portable"[^>]*>.*?</\1>',text,re.S)
-    assert portable_match, (name,'explicit portable scope missing')
-    portable_region=portable_match.group(0)
-    portable_short=re.search(r'<code>([^<]+)</code>',portable_region).group(1)
-    assert data['heads']['portable']['commit'].startswith(portable_short),(name,'portable head stale',portable_short)
-    counter=re.search(r'<p data-commit-count-summary="true">(.*?)</p>',text,re.S).group(1)
-    for count in [data['heads']['shared']['uniqueNonMerge'],data['heads']['mainline']['uniqueNonMerge'],data['portableOnlyBeyondShared']]:
-        assert f'<strong>{count:,}</strong>' in counter
-    # Acceptance date is distinct from the visible historical committer-date range.
-    # Source-only cards do not extend accepted shared/portable ancestry.
-    current_dates=[re.search(r'<time datetime="([^\"]+)"',region).group(1) for region in [shared_region,portable_region]]
-    for value in current_dates:assert archive_end>=dt.date.fromisoformat(value[:10]),(name,'archive ends before accepted milestone')
+home=(root/'index.html').read_text()
+assert home.count('href="/progress/"') >= 2
+assert 'class="build-timeline"' not in home
+name='progress/index.html'
+text=(root/name).read_text()
+shared_region=text[text.index('<div class="build-latest"'):]
+shared_short=re.search(r'<code>([^<]+)</code>',shared_region).group(1)
+assert data['heads']['shared']['commit'].startswith(shared_short),(name,'shared head stale',shared_short)
+portable_match=re.search(r'<(aside|section) class="build-progress" data-commit-scope="portable"[^>]*>.*?</\1>',text,re.S)
+assert portable_match, (name,'explicit portable scope missing')
+portable_region=portable_match.group(0)
+portable_short=re.search(r'<code>([^<]+)</code>',portable_region).group(1)
+assert data['heads']['portable']['commit'].startswith(portable_short),(name,'portable head stale',portable_short)
+counter=re.search(r'<p data-commit-count-summary="true">(.*?)</p>',text,re.S).group(1)
+for count in [data['heads']['shared']['uniqueNonMerge'],data['heads']['mainline']['uniqueNonMerge'],data['portableOnlyBeyondShared']]:
+    assert f'<strong>{count:,}</strong>' in counter
+# Acceptance date is distinct from the visible historical committer-date range.
+# Source-only cards do not extend accepted shared/portable ancestry.
+current_dates=[re.search(r'<time datetime="([^\"]+)"',region).group(1) for region in [shared_region,portable_region]]
+for value in current_dates:assert archive_end>=dt.date.fromisoformat(value[:10]),(name,'archive ends before accepted milestone')
 
 parser=argparse.ArgumentParser();parser.add_argument('--app-repo',type=Path);args=parser.parse_args()
 if args.app_repo:

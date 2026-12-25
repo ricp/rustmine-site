@@ -2,7 +2,7 @@
 
 This repository contains only the public RustMine engineering journal website. The RustMine application source is maintained separately.
 
-The main static site includes: Home (`index.html`), Progress, Screens, Method, Journal, Design directions, and Privacy (each with its own `index.html`). Home gives a short dated snapshot; the deeper pages retain the source captions and evidence limits. Shared styling and behavior are in `site.css` and `site.js`. Assets, favicons, and `analytics.js` are local; the site needs no build pipeline. `legacy-fragments.js` on Home forwards previously shared root fragments and daily-note links to their new destinations.
+The main static site includes: Home (`index.html`), Progress, Screens, Method, Journal, Design directions, and Privacy (each with its own `index.html`). Home introduces the demo and links to Progress for the detailed timeline; the deeper pages retain the source captions and evidence limits. Shared styling and behavior are in `site.css` and `site.js`. Assets, favicons, and `analytics.js` are local; the site needs no build pipeline. `legacy-fragments.js` on Home forwards previously shared root fragments and daily-note links to their new destinations.
 
 The favicon set uses the current site's orange square mark on deep forest green. `favicon.svg` is the vector master; the ICO, PNG, Apple touch icon, and `site.webmanifest` provide browser and home screen sizes. The three exploratory brand directions remain unchosen.
 
