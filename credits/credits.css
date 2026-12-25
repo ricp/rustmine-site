@@ -16,7 +16,6 @@
   padding-block: 12px;
   font-size: 1rem;
 }
-.hosting-tree { width: 40px; flex: none; margin-right: -9px; }
 .hosting-row img { width: 94px; height: auto; flex: none; }
 .hosting-row b { margin-left: 17px; font-size: .9375rem; text-decoration: underline; text-underline-offset: 4px; }
 
@@ -26,7 +25,6 @@
 }
 @media (max-width: 760px) {
   .hosting-row { gap: 12px; font-size: .875rem; line-height: 1.55; }
-  .hosting-tree { width: 31px; margin: 0; }
   .hosting-row img { width: 72px; }
   .hosting-end { display: block; }
   .hosting-row b { margin-left: 5px; font-size: inherit; }
@@ -36,7 +34,6 @@
 }
 @media (max-width: 355px) {
   .hosting-row { gap: 8px; }
-  .hosting-tree { width: 25px; }
   .hosting-row img { width: 60px; }
   .hosting-row b { margin-left: 2px; }
 }
