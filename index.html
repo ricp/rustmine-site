@@ -11,13 +11,13 @@
   <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="description" content="I’m Richard Piacentini. RustMine is my personal experiment to rebuild Redmine in Rust while keeping the data and behavior people rely on.">
+  <meta name="description" content="I’m Richard Piacentini. I’m rebuilding Redmine in Rust to see whether it can use fewer resources while preserving existing data and workflows. Try the live demo.">
   <link rel="canonical" href="https://rustmine.org/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RustMine">
   <meta property="og:url" content="https://rustmine.org/">
-  <meta property="og:title" content="RustMine: Rebuilding Redmine in Rust | Engineering Journal">
-  <meta property="og:description" content="I’m Richard Piacentini. RustMine is my personal experiment to rebuild Redmine in Rust while keeping the data and behavior people rely on.">
+  <meta property="og:title" content="RustMine: Can a Rust rewrite cut hosting costs?">
+  <meta property="og:description" content="I’m Richard Piacentini. I’m rebuilding Redmine in Rust to see whether it can use fewer resources while preserving existing data and workflows. Try the live demo.">
   <meta property="og:image" content="https://rustmine.org/social-card-2026-10-20.png">
   <meta property="og:image:secure_url" content="https://rustmine.org/social-card-2026-10-20.png">
   <meta property="og:image:type" content="image/png">
@@ -25,11 +25,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="RustMine: Keep Redmine’s data. Rebuild its core in Rust.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RustMine: Rebuilding Redmine in Rust | Engineering Journal">
-  <meta name="twitter:description" content="I’m Richard Piacentini. RustMine is my personal experiment to rebuild Redmine in Rust while keeping the data and behavior people rely on.">
+  <meta name="twitter:title" content="RustMine: Can a Rust rewrite cut hosting costs?">
+  <meta name="twitter:description" content="I’m Richard Piacentini. I’m rebuilding Redmine in Rust to see whether it can use fewer resources while preserving existing data and workflows. Try the live demo.">
   <meta name="twitter:image" content="https://rustmine.org/social-card-2026-10-20.png">
   <meta name="twitter:image:alt" content="RustMine: Keep Redmine’s data. Rebuild its core in Rust.">
-  <title>RustMine: Rebuilding Redmine in Rust | Engineering Journal</title>
+  <title>RustMine: Can a Rust rewrite cut hosting costs?</title>
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -45,8 +45,8 @@
       "@type": "WebPage",
       "@id": "https://rustmine.org/#webpage",
       "url": "https://rustmine.org/",
-      "name": "RustMine: Rebuilding Redmine in Rust | Engineering Journal",
-      "description": "I’m Richard Piacentini. RustMine is my personal experiment to rebuild Redmine in Rust while keeping the data and behavior people rely on.",
+      "name": "RustMine: Can a Rust rewrite cut hosting costs?",
+      "description": "I’m Richard Piacentini. I’m rebuilding Redmine in Rust to see whether it can use fewer resources while preserving existing data and workflows. Try the live demo.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://rustmine.org/#website"
@@ -70,6 +70,7 @@
     <link rel="stylesheet" href="/admin-videos.css">
   <script src="/legacy-fragments.js"></script>
   <link rel="stylesheet" href="/credits/credits.css">
+  <link rel="stylesheet" href="/assets/site/home.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -91,32 +92,30 @@
         <span>Thanks to CuvéeBits for <span class="hosting-end">discounted hosting. <b>Credits</b></span></span>
       </div>
     </a>
-<section class="hero hero-alpha" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="eyebrow">Public preview · Live demo</div>
-        <div class="hero-main" id="private-alpha">
-          <h1 id="hero-title">RustMine<br><em>The demo is live.</em></h1>
-          <p class="hero-copy">Explore the Rust rewrite of Redmine in your browser with a fictional team and five sample projects. <a href="/status/">See what’s tested and what’s still open</a>.</p>
-          <div class="hero-actions"><a class="hero-primary" href="https://demo.rustmine.org/">Open the live demo <span aria-hidden="true">→</span></a> <a class="hero-secondary" href="/feedback/">Report a problem</a></div>
-          <p class="build-jump"><strong>1 GB RAM cap, no swap</strong> for the RustMine app container. PostgreSQL runs separately.</p>
-          <p class="build-jump"><a href="/journal/#private-alpha-2026-12-01">Read the first Alpha announcement</a>. <!-- project-status:distribution-inline -->The hosted demo is public, but there’s no public application download.<!-- /project-status:distribution-inline --></p>
-          <p class="build-jump"><a href="/journal/#wiki-history-comparisons-2026-12-21">21 December: Checking Wiki History comparisons against Redmine →</a></p>
-          <p class="hero-byline"><img src="/assets/site/portrait-richard.jpg" alt="Portrait of Richard Piacentini" width="46" height="46"><span>by Richard Piacentini &amp; AI Agents</span></p>
-          <p class="hero-tagline">Keep Redmine’s data.<br><em>Rebuild its core in Rust.</em></p>
-          <div class="hero-copy"><p>RustMine is my experiment in rebuilding Redmine’s core with AI agents and checking the result against the original.</p></div>
-          <div class="hero-actions"><a class="hero-secondary" href="/progress/">See current progress</a><a class="hero-secondary" href="#comparison">Watch the comparison</a></div>
-        </div>
-        <aside class="hero-note" aria-label="The question behind RustMine">
-          <div class="mini-title">The question behind the work</div>
-          <strong>Can a Rust rewrite keep what people rely on?</strong>
-          <p>I’m testing real workflows against Redmine’s behavior while keeping its existing data. I’m not making speed or hosting-cost claims.</p>
-          <div class="note-foot micro">Personal experiment · not yet for customer installations</div>
-        </aside>
-      </div>
-      <div class="wrap hero-tail"><span>Personal experiment · private source</span><span>Built around existing Redmine data</span><span>No speed result yet</span></div>
-    </section>
+<section class="opening" id="top" aria-labelledby="hero-title">
+ <div class="wrap intro">
+  <div class="lead" id="private-alpha">
+   <div class="label"><span class="dot"></span>RustMine &nbsp;·&nbsp; Public preview · Live demo</div>
+   <h1 id="hero-title">Can a Rust rewrite <em>cut hosting costs?</em></h1>
+   <p class="summary">I’m rebuilding Redmine in Rust to find out whether I can run it on fewer resources while preserving the data and workflows people rely on.</p>
+   <div class="actions"><a class="primary" href="https://demo.rustmine.org/">Try the live demo <span aria-hidden="true">→</span></a><a class="secondary" href="/method/#benchmark">How I’m testing it</a></div>
+  </div>
+  <figure class="stack">
+   <img src="/assets/site/hosting-stack.svg" width="540" height="385" alt="">
+   <figcaption><span class="ram">1 GB</span><span>RAM cap for the demo app. Swap is disabled. PostgreSQL runs separately.</span></figcaption>
+  </figure>
+ </div>
+ <div class="wrap research"><div class="field">Benchmark notes</div><p>Early private benchmarks look promising. I’m still optimizing the SQL and measuring how much work the app and database each do. I want to see whether the difference is big enough to lower a real hosting bill.</p></div>
+</section>
+<section class="invite" id="trial" aria-labelledby="trial-title"><div class="wrap twocol">
+ <div><div class="field">Early trial interest</div><h2 id="trial-title">Does your team<br> run <em>Redmine?</em></h2>
+ <a class="try" href="https://www.linkedin.com/in/richardpiacentini/">Talk to Richard about a trial <span aria-hidden="true">↗</span></a></div>
+ <div><p>Pick something you do every week in Redmine and try it in a <a href="https://demo.rustmine.org/">RustMine sample project</a>. Did you get the same result? If anything worked differently, tell me what you expected and what happened.</p>
+ <p>I’d also like to hear from teams interested in an early trial. Tell me roughly how many people use your Redmine installation, what you run it on, and which workflow you can’t afford to break.</p>
+ <a class="more" href="/feedback/">Report a problem</a> · <a class="more" href="/status/">See what’s available today</a></div>
+</div></section>
     <section class="works-callout" aria-labelledby="works-callout-title"><div class="wrap">
-      <div><h2 id="works-callout-title">What’s already available?</h2><p>Explore the menus and screens, see which actions we’ve tested, and check what still needs work.</p></div>
+      <div><h2 id="works-callout-title">What’s already available?</h2><p><!-- project-status:distribution-inline -->The hosted demo is public, but there’s no public application download.<!-- /project-status:distribution-inline --> <a href="/journal/#private-alpha-2026-12-01">Read the first Alpha announcement</a>.</p></div>
       <a class="works-cta" href="/what-works/">Browse features</a>
     </div></section>
     <section class="admin-videos comparison-video" id="comparison" aria-labelledby="comparison-title">
@@ -141,6 +140,14 @@
         </figure>
       </div>
     </section>
+<section class="advice" id="beta" aria-labelledby="contact-title"><div class="wrap twocol" id="contact">
+ <div><div class="author" id="beta-title"><img alt="" src="/assets/site/portrait-richard.jpg" width="82" height="82"><div><strong>Richard Piacentini</strong><br>Fractional CTO &amp; software architect</div></div>
+ <h2 id="contact-title">Would I recommend a rewrite <em>for your system?</em></h2></div>
+ <div><p>Maybe. If a handful of expensive queries are driving your hosting bill, I’d start there. If an aging component is difficult to secure or change, I’d look at replacing that part first.</p>
+ <p>RustMine is where I’m taking the more ambitious route and documenting what it costs, what breaks and what I learn along the way.</p>
+ <p>If you’re weighing a similar decision, tell me what’s getting expensive and what needs to keep working.</p>
+ <a class="primary" href="https://www.linkedin.com/in/richardpiacentini/">Message me on LinkedIn <span aria-hidden="true">↗</span></a></div>
+</div></section>
     <section class="admin-videos" id="admin-videos" aria-labelledby="admin-videos-title">
       <div class="wrap">
         <div class="video-head">
@@ -175,7 +182,8 @@
         <p class="video-foot">Recorded in a development environment with fixture data. These clips show selected administration screens; they do not establish full Redmine behavior or production readiness.</p>
       </div>
     </section>
-    <section class="section" aria-labelledby="home-story-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Why I started</div><h2 id="home-story-title">I love Redmine. I also want it to be faster.</h2></div><p>I’ve used Redmine since 2007, including for customers. I’m building RustMine to see whether Rust can preserve the data and behavior those projects depend on while using fewer resources. I haven’t measured a speed or cost improvement yet. <a href="/method/#story">Read the full story</a>.</p></div></div></section>
+    <section class="section" aria-labelledby="home-story-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Why I started</div><h2 id="home-story-title">I’ve used Redmine since 2007.</h2></div><p>I’ve relied on it for my own projects and for customers. I’m working with AI agents to rebuild its core in Rust. I use characterization tests to capture how Redmine behaves and check the rewrite against it. <a href="/method/#story">Read the full story</a>.</p></div></div></section>
+<div class="wrap home-news"><a href="/journal/#wiki-history-comparisons-2026-12-21">21 December: Checking Wiki History comparisons against Redmine →</a></div>
 <section class="build-timeline" id="latest" aria-labelledby="latest-title"><div class="wrap"><div class="build-head"><div><div class="eyebrow">Latest verified work</div><h2 id="latest-title">Where the work stands.</h2></div></div>
   <p class="status-link"><a href="/status/">Looking for a concise assessment? Read current status and compatibility.</a></p>
 <p class="build-jump activity-link" data-activity-cutoff="2026-11-28T03:20:52.555000+00:00"><a href="/journal/#activity">November activity: <strong>1,373 application commits</strong> in the sources checked on <time datetime="2026-11-28T03:20:52.555000+00:00">28 November, 03:20 UTC</time> · latest counted commit: 24 November →</a></p>
@@ -205,7 +213,6 @@
   <aside class="build-progress" data-commit-scope="portable" aria-labelledby="branch-progress-title"><span class="eyebrow" id="branch-progress-title">Portable Projects visual review · <time datetime="2026-10-31T21:22:34Z">31 October 2026, 21:22 UTC</time></span><p>A separate Apple Silicon review at <code>d740788c</code> matches the named Projects row heights, phone-button widths and actual-user markers in bounded comparisons with Redmine 7.0.2. All <strong>73 selected regressions</strong> and <strong>13 matched browser checks</strong> passed, followed by data and extracted-package checks. Horizontal column widths, broader catalogs and full parity remain open. Local preview <code>0c82dd78</code> is now accepted; this newer portable head has not been promoted. <a href="/progress/#projects-visual-review-2026-10-31">Read the visual review evidence and limits</a>.</p><p data-commit-count-summary="true">Recorded Git scope: <strong>1,904</strong> unique non-merge commits in preview source base <code>0c82dd78</code>; <strong>1,785</strong> in application main/develop <code>eff7f9e0</code>; <strong>1</strong> additional portable-only commit in <code>d740788c</code>. The 9 November delivered preview adds a pinned local source overlay, with no new application Git head counted. <a href="/journal/#build-history">Daily counts, exact heads and method</a>.</p></aside>
 </div></section>
 <section class="section" aria-labelledby="routes-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Explore</div><h2 id="routes-title">Follow the work.</h2></div></div><div class="cost-grid"><article class="cost-item"><h3><a href="/progress/">Progress</a></h3><p>What is integrated and what is still in development.</p></article><article class="cost-item"><h3><a href="/screens/">Screens and video</a></h3><p>Real fixture captures with their limits.</p></article><article class="cost-item"><h3><a href="/method/">Method</a></h3><p>Why and how I compare behavior.</p></article><article class="cost-item"><h3><a href="/journal/">Journal</a></h3><p>Dated evidence and milestones.</p></article></div></div></section>
-<section class="contact" id="beta" aria-labelledby="contact-title"><div class="wrap contact-row" id="contact"><div><div class="eyebrow" id="beta-title" style="color:var(--mint)">Continue the conversation · future beta interest</div><h2 id="contact-title">Questions about RustMine or a project in your team?</h2><div class="contact-copy"><p>Tell me what has to keep working. I’d also like to hear from people interested in testing when a beta is ready.</p></div></div><div class="contact-links"><a class="linkedin-contact" href="https://www.linkedin.com/in/richardpiacentini/" rel="noopener noreferrer" target="_blank" aria-label="Message me on LinkedIn (opens in a new tab)" title="Opens in a new tab"><svg class="linkedin-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="2" fill="#fff"/><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.371 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Message me on LinkedIn </span></a></div></div></section>
   </main>
 <div class="screen-viewer" id="screen-viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" aria-describedby="viewer-description" hidden>
     <div class="viewer-panel">
@@ -214,7 +221,7 @@
       <p class="viewer-caption" id="viewer-description"></p>
     </div>
   </div>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-24">24 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-25">25 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
   <script src="/admin-videos.js" defer></script>

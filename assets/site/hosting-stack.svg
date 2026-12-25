@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 385" fill="none">
+<defs>
+ <pattern id="grid" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 0 60 30 M60 0 0 30" stroke="#8ebdb2" stroke-width=".65" opacity=".21"/></pattern>
+ <linearGradient id="board" x2="1" y2=".3"><stop stop-color="#408072"/><stop offset="1" stop-color="#235747"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#28574b"/><stop offset=".48" stop-color="#183930"/><stop offset="1" stop-color="#0b221e"/></linearGradient>
+ <linearGradient id="copper"><stop stop-color="#ffc490"/><stop offset="1" stop-color="#d85f30"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#589283" stop-opacity=".47"/><stop offset="1" stop-color="#589283" stop-opacity="0"/></radialGradient>
+ <g id="blade" stroke-linejoin="round">
+  <path d="M102 0 239 -68 376 0 239 68Z" fill="url(#board)" stroke="#abd6c2" stroke-width="1.25"/>
+  <path d="M102 0v35l137 69V68Z" fill="url(#metal)" stroke="#98c4b5" stroke-width="1.25"/>
+  <path d="M239 68v36l137-69V0Z" fill="#112d29" stroke="#87ad9f" stroke-width="1.3"/>
+  <path d="M111 4v26l119 60V64ZM248 64v26l119-60V4Z" stroke="#6a9585" stroke-width=".8"/>
+  <path id="slots" d="M262 61v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14m5-16v14" stroke="#6d9d8c" stroke-width="2.1" transform="skewY(-4) translate(0 16)"/>
+  <g fill="#e9b28c"><circle cx="123" cy="22" r="2.6"/><circle cx="132" cy="26.5" r="2.6"/></g>
+  <path d="m185 53 33 16m-33-11 33 16" stroke="#6a9b89" stroke-width="2"/>
+ </g>
+</defs>
+<ellipse cx="244" cy="184" rx="252" ry="189" fill="url(#glow)"/>
+<rect x="0" y="0" width="540" height="385" fill="url(#grid)"/>
+<g stroke="#a2c7b4" opacity=".6" stroke-dasharray="4 4">
+<path d="M102 96v146m274-146v146M239 164v156m0-296v120"/>
+<path d="M74 261 239 343 404 261 239 179Z"/>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M103 237 56 260v42l-47 24m349-66 68 34h45l55 28M102 152l-49 25H10m366 13 63 32h84" stroke="#92bbab" opacity=".75"/>
+<path d="m115 241-49 25v43l-41 21m334-58 65 32h41l50 26" stroke="#ff9965"/>
+<g fill="#f9a374"><circle cx="25" cy="330" r="3"/><circle cx="515" cy="330" r="3"/><circle cx="471" cy="294" r="3"/><circle cx="53" cy="177" r="3"/></g>
+<use href="#blade" y="225"/>
+<use href="#blade" y="158"/>
+<use href="#blade" y="91"/>
+<path d="M102 91 239 23 376 91 239 159Z" stroke="#ffc493" stroke-width="1.8"/>
+<path d="M102 91v7l137 68v-7Z" fill="#f09b67"/><path d="M239 159v7l137-68v-7Z" fill="#c96135"/>
+<path d="M121 91 239 32 357 91 239 150Z" stroke="#accab9" stroke-opacity=".65"/>
+<g transform="matrix(1 .5 -1 .5 239 91)" fill="url(#copper)">
+  <path d="M-35 -35H35V35H-35ZM-26 -26V26H26V-26Z" fill-rule="evenodd" transform="rotate(-9)"/>
+  <path d="M-11 -11H11V11H-11Z" transform="rotate(-9)"/>
+</g>
+<path d="m286 66 62-31h154M356 252l61 30h88" stroke="#e8bc96" stroke-width="1.3"/>
+<circle cx="286" cy="66" r="4" fill="#ffad79"/><circle cx="356" cy="252" r="4" fill="#ffad79"/>
+<g font-family="Menlo,monospace" font-size="13" font-weight="600" fill="#edf3dc" letter-spacing="1">
+<text x="355" y="26">RUSTMINE APP</text>
+<text x="417" y="272">HOST</text>
+</g></g></svg>
