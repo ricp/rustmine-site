@@ -71,7 +71,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-27">27 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
+    <div class="corner"><div class="ribbon"><span>SITE UPDATED</span><time datetime="2026-12-30">30 DEC 2026</time><small>UTC · IN PROGRESS</small></div></div>
     <div class="wrap header-row">
       <div class="brand-lockup"><a class="brand" href="/" aria-label="RustMine home"><span class="brand-mark" aria-hidden="true"><span></span></span>RustMine<span style="color:var(--accent)">.</span></a></div>
       <nav class="site-nav desktop-nav" id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/progress/">Progress</a><a href="/screens/">Screens</a><a href="/method/">Method</a><a class="nav-works" href="/what-works/">What's available</a><a href="/journal/" aria-current="page">Journal</a><a class="nav-contact" href="/#contact">Contact</a></nav>
@@ -85,10 +85,18 @@
 <section class="build-timeline" id="build-history" aria-labelledby="build-title">
       <div class="wrap">
         <div class="build-head">
-          <div><div class="eyebrow">Build journal</div><h2 id="build-title">The build, day by day.</h2><p>November committed activity and dated work summaries appear first. The separate October chart below preserves one historical accepted-preview snapshot. Source activity, local verification and public application availability are different things.</p></div>
+          <div><div class="eyebrow">Build journal</div><h2 id="build-title">The build, day by day.</h2><p>Recent engineering notes come first, followed by dated application activity and historical work summaries. The separate October chart below preserves one historical accepted-preview snapshot. Source activity, local verification and public application availability are different things.</p></div>
           <aside class="build-intent" aria-label="Engineering notes"><p>Dated engineering notes.</p><small>Each entry records a verified snapshot, not a live feed.</small></aside>
         </div>
         <p class="build-jump catalog-link" id="what-works-guide"><a href="/what-works/">What’s available in RustMine? Browse the menus, tested actions and known gaps →</a></p>
+        <article class="build-progress" id="shared-sql-2026-12-30" aria-labelledby="shared-sql-2026-12-30-title">
+          <div class="eyebrow">Local engineering check · <time datetime="2026-12-30">30 December 2026 UTC</time></div>
+          <h3 id="shared-sql-2026-12-30-title">The database work we shouldn’t be doing twice.</h3>
+          <p>Over the last three days we continued comparing RustMine against Redmine 7.0.4 and removing repeated reads around pages, not just the queries that produce their content. Across 130 matched local PostgreSQL requests, RustMine now executes 8,480 SQL statements instead of 11,274. That is 2,794 fewer statements (24.8%).</p>
+          <p>For example, the tested guest Roadmap view went from 111 to 46 SQL statements, Documents from 93 to 28, and the guest Wiki from 103 to 38. The signed-in Wiki member repeat went from 78 to 56, compared with Redmine’s 29. There is still work to do.</p>
+          <p>Of 48 workflow families reviewed, 30 have a measured reduction in SQL statements and one in fetched rows. The covered outputs, access and state were checked before accepting the changes. These are improvements in tested scopes, not completed verification of 31 entire families.</p>
+          <p>These numbers measure executed SQL statements before and after local RustMine changes. They do not establish page speed, hosting cost, full compatibility, or a new public demo release.</p>
+        </article>
         <article class="build-progress" id="shared-sql-2026-12-27" aria-labelledby="shared-sql-2026-12-27-title">
           <div class="eyebrow">Local engineering check · <time datetime="2026-12-27">27 December 2026 UTC</time></div>
           <h3 id="shared-sql-2026-12-27-title">Less database work, across more than one screen.</h3>
@@ -402,7 +410,7 @@
       <p class="viewer-caption" id="viewer-description"></p>
     </div>
   </div>
-<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-27">27 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
+<footer><div class="wrap"><span>I’m Richard Piacentini. RustMine is my independent project and is not affiliated with Redmine.</span><span>Site content updated · <time datetime="2026-12-30">30 December 2026 UTC</time></span><p><a href="/status/">Current status and compatibility</a></p><p class="footer-analytics">Analytics: Cloudflare Web Analytics and Google Analytics 4 run automatically on visits. <a href="/privacy/">Privacy details</a>. · <a href="/design/">Design directions</a> · <a href="/">Home</a>.</p></div></footer>
   <script src="/analytics.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
